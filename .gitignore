@@ -1,0 +1,5 @@
+# Los datos de DrivenData no se pueden redistribuir (ver data/README.md)
+data/*.csv
+data/procesado/
+__pycache__/
+.ipynb_checkpoints/
