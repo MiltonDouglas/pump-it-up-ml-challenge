@@ -24,9 +24,9 @@ requirements.txt librerías y versiones
 | Notebook | Contenido | Responsable |
 |---|---|---|
 | 01_eda.ipynb | Comprensión del problema y análisis exploratorio | Milton |
-| 02_limpieza.ipynb | Nulos, ceros que son nulos, nombres y columnas repetidas | Paula |
+| 02_Preprocesamiento.ipynb | Nulos, ceros que son nulos, nombres y columnas repetidas | Paula |
 | 03_variables_clustering.ipynb | Variables nuevas, codificación, escalado y clustering | Luis |
-| 04_modelos.ipynb | Modelos, comparativa y ajuste de hiperparámetros | Pablo |
+| 04_modelado.ipynb | Modelos, comparativa y ajuste de hiperparámetros | Pablo |
 | 05_evaluacion.ipynb | Métricas, análisis de errores y envío a DrivenData | Por confirmar |
 
 ## Criterios propuestos
@@ -39,4 +39,12 @@ requirements.txt librerías y versiones
 
 ## Resultados
 
-Pendiente.
+Mejor modelo de la parte 04: **Random Forest ajustado** (codificación ordinal y clustering con k = 14).
+
+| Métrica (validación cruzada, 5 folds) | Valor |
+|---|---|
+| Accuracy | 0,813 ± 0,003 |
+| F1 macro | 0,692 |
+| Baseline (clase mayoritaria) | 0,543 |
+
+Pendiente: evaluación por clase y puntuación en DrivenData (parte 05).

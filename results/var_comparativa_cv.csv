@@ -1,0 +1,3 @@
+versión,accuracy,± acc,F1 macro,± F1
+A. Sin clustering,0.8071,0.0021,0.6936,0.0041
+B. Con clustering,0.8081,0.0026,0.6954,0.0045

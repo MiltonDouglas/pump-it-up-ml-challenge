@@ -3,3 +3,8 @@ data/*.csv
 data/procesado/
 __pycache__/
 .ipynb_checkpoints/
+
+# Entorno virtual y salidas pesadas del modelado (no subir)
+.venv/
+results/*.joblib
+results/predicciones_*.csv
