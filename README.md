@@ -27,7 +27,7 @@ requirements.txt librerías y versiones
 | 02_Preprocesamiento.ipynb | Nulos, ceros que son nulos, nombres y columnas repetidas | Paula |
 | 03_variables_clustering.ipynb | Variables nuevas, codificación, escalado y clustering | Luis |
 | 04_modelado.ipynb | Modelos, comparativa y ajuste de hiperparámetros | Pablo |
-| 05_evaluacion.ipynb | Métricas, análisis de errores y envío a DrivenData | Por confirmar |
+| 05_evaluacion.ipynb | Métricas por clase, matriz de confusión y análisis de errores | Adrián |
 
 ## Criterios propuestos
 
@@ -39,7 +39,7 @@ requirements.txt librerías y versiones
 
 ## Resultados
 
-Mejor modelo de la parte 04: **Random Forest ajustado** (codificación ordinal y clustering con k = 14).
+Modelo final: **Random Forest ajustado** (codificación ordinal y clustering con k = 14).
 
 | Métrica (validación cruzada, 5 folds) | Valor |
 |---|---|
@@ -47,4 +47,6 @@ Mejor modelo de la parte 04: **Random Forest ajustado** (codificación ordinal y
 | F1 macro | 0,692 |
 | Baseline (clase mayoritaria) | 0,543 |
 
-Pendiente: evaluación por clase y puntuación en DrivenData (parte 05).
+Puntuación en DrivenData (test): **0,8210** de accuracy, equipo Grupo 8 UE, 22/12/2026.
+
+El F1 de cada clase es 0,851 en `functional`, 0,813 en `non functional` y 0,413 en `functional needs repair`, que es la más difícil de predecir.
